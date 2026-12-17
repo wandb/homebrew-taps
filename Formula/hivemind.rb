@@ -3,8 +3,8 @@ class Hivemind < Formula
 
   desc "Syncs agentic coding sessions to Weights & Biases"
   homepage "https://github.com/wandb/agentstream-py"
-  url "https://github.com/wandb/homebrew-taps/releases/download/hivemind-v1.1.2/wandb_hivemind-1.1.2-py3-none-any.whl"
-  sha256 "78a97398c08a8d248ae93e711973b1fabf0e35f99a8ddab0249ccd8ef9ee2adb"
+  url "https://github.com/wandb/homebrew-taps/releases/download/hivemind-v1.1.3/wandb_hivemind-1.1.3-py3-none-any.whl"
+  sha256 "86d2a883f45a0aa05868eef242591b9cd6e891eb9c14d1fc2a3c5c59f54c70fd"
   license "MIT"
 
   # Requires Python >= 3.13 (update formula when Homebrew moves to newer Python)
@@ -18,8 +18,8 @@ class Hivemind < Formula
   depends_on "rpds-py"
 
   resource "agentstream" do
-    url "https://github.com/wandb/homebrew-taps/releases/download/hivemind-v1.1.2/wandb_agentstream-1.1.2-py3-none-any.whl"
-    sha256 "360ef5aa38ee79228c7de86df33087e0daa7b6677e2e2353701f1b7364b59e3e"
+    url "https://github.com/wandb/homebrew-taps/releases/download/hivemind-v1.1.3/wandb_agentstream-1.1.3-py3-none-any.whl"
+    sha256 "5ac1417754e53b4052ece53405938ff98e31b0e0446ff8c56dd0f849aff14860"
   end
 
   def install
