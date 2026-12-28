@@ -1,6 +1,6 @@
 cask "wandb-hivemind-prerelease" do
-  version "1.2.0rc1"
-  sha256 arm: "b8cf0adead71ac8eda92946a34a7b6586a3be79d2a1d9d961c4ea5947d3cf79f"
+  version "1.2.0rc2"
+  sha256 arm: "8e2bdf5502dfd4a36a861e8dfb7d2eb6d263511c4a291b3bcb0bee3096c35587"
 
   url "https://github.com/wandb/hivemind/releases/download/v#{version}/hivemind-darwin-arm64"
   name "W&B HiveMind (pre-release)"
